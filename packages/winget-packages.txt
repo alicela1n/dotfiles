@@ -10,8 +10,8 @@ WerWolv.ImHex
 LocalSend.LocalSend
 Obsidian.Obsidian
 OBSProject.OBSStudio
-ONLYOFFICE.DesktopEditors
 Telegram.TelegramDesktop
+TheDocumentFoundation.LibreOffice
 Mozilla.Thunderbird
 Microsoft.WSL
 whitewaterfoundry.fedora-remix-for-wsl

@@ -2,7 +2,6 @@ appcleaner
 blockblock
 daisydisk
 dosbox-x
-element
 firefox
 font-hack-nerd-font
 ghostty
@@ -12,14 +11,15 @@ iterm2
 kde-connect
 knockknock
 legcord
+libreoffice
 localsend
 lulu
 macvim-app
 notesnook
 obs
-onlyoffice
 onyx
 oversight
+sable
 signal
 sioyek
 tailscale
@@ -29,7 +29,6 @@ temurin
 thunderbird
 transmission
 utm
-vorssaint
 visual-studio-code
 vlc
 wireshark
