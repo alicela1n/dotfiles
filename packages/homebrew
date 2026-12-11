@@ -5,9 +5,14 @@ ccache
 cdrtools
 clang-format
 cmake
+colima
 colordiff
 coreutils
 dmg2img
+docker
+docker-buildx
+docker-compose
+docker-credential-helper
 dos2unix
 dosfstools
 fastfetch
@@ -18,6 +23,7 @@ gd
 htop
 inetutils
 links
+lima
 llvm
 lynx
 mdf2iso

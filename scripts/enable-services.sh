@@ -17,5 +17,5 @@ if [[ $(uname -s) == "Linux" ]]; then
         printf "unknown init system\n"
     fi
 elif [[ "$(uname -s)" == "Darwin" ]]; then
-    printf "Nothing to enable atm\n"
+	brew services start colima
 fi
