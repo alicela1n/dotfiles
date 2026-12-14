@@ -25,6 +25,7 @@ ninja
 node
 qemu
 ripgrep
+syncthing
 telnet
 tmux
 vim
