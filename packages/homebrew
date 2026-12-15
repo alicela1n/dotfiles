@@ -35,6 +35,7 @@ ninja
 node
 qemu
 ripgrep
+sox
 tmux
 wireguard-tools
 yarn
